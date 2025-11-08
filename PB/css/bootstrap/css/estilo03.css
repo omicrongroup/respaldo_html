@@ -1,0 +1,40 @@
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgb(0 0 0);
+    
+}
+
+.card-header {
+    margin-bottom: 0;
+    background-color: rgb(255 102 0);
+}
+
+
+
+.btn-success {
+    color: #ffffff;
+    background-color: #ff6000;
+    border-color: #ff6600;
+}
+.btn-success:active, .show>.btn-success.dropdown-toggle {
+    color: #ffffff;
+    background-color: #ff6600;
+    border-color: #ffffff;
+}
+.btn-check:focus+.btn-success, .btn-success:focus {
+    color: #fff;
+    background-color: #ff6600;
+    border-color: #ff6600;
+    box-shadow: 0 0 0 0.25rem rgb(255 102 0 / 50%);
+} 
+.btn-success:hover {
+    color: #fff;
+    background-color: #ff6600;
+    border-color: #ffffff;
+}

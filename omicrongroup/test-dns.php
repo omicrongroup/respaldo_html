@@ -1,0 +1,1 @@
+<?php $ip = gethostbyname('omicrongroup.ddns.net'); echo $ip; ?>

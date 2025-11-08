@@ -1,0 +1,39 @@
+element.style {
+    background-color: #000000;
+}
+.Estilos1 {
+	font-family: "Viner Hand ITC";
+	font-size: 24px;
+	color: #DA0000;
+}
+.Estilos2 {
+	font-family: "Viner Hand ITC";
+	font-size: 18px;
+	color: #FFFFFF;
+}
+.Estilos3 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FF0000;
+}
+.Estilos4 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFFFFF;
+}.Estilos4Grande {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.Estilos4GrandeNegro {
+
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #000000;
+}
